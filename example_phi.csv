@@ -1,0 +1,7 @@
+partner,action,phi
+h,add,1.0
+h,inspect,0.5
+h,wait,0.0
+r,add,1.0
+r,inspect,0.5
+r,wait,0.0
